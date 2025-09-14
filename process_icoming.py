@@ -27,9 +27,13 @@ question_embedding = create_embedding([incoming_queary])[0]
 # print(np.vstack(df['embedding'].values))
 # print(np.vstack(df['embedding'].shape))
 similarities = cosine_similarity(np.vstack(df['embedding']), [question_embedding]).flatten()
-print(similarities)
+# print(similarities)
 top_results = 3
 max_index = similarities.argsort()[::-1][0:top_results] 
-print(max_index)
+# print(max_index)
 new_df = df.loc[max_index]
-print(new_df[["title", "number", "text"]])
+# print(new_df[["title", "number", "text"]])
+
+
+for index, item in new_df.iterrows():
+    print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
