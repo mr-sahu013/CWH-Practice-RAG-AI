@@ -1,0 +1,9 @@
+I'd be happy to help you with guiding your users.
+
+So, the user is asking "How do websites work?" Can I help you with that?
+
+In this course, we're covering the basics of web development. In video 1, "Installing VS Code & How Websites Work", we discuss how websites are opened and viewed by browsers. Specifically, at around 1:20 (or 920 seconds), we talk about which part is responsible for displaying a website's content.
+
+If you want to know more about how websites work in general, I'd recommend checking out video 1 again. We go into more detail about the role of the browser and how it interacts with web servers to display website content. It starts at around 0:00 (or 678 seconds) for that part of the lecture.
+
+If you're looking for a deeper dive on the technical aspects, we might cover that later in the course. Would you like me to guide you to those videos as well?
