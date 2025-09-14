@@ -1,0 +1,9 @@
+I am teaching web development using Sigma web development course. Here are  video subtitle chunks conaining video title, video number, start time in seconds, end time in seconds, 
+text at that time :
+
+{"title":{"887":"Installing VS Code & How Websites Work","890":"Installing VS Code & How Websites Work","9":"Installing VS Code & How Websites Work","665":"Installing VS Code & How Websites Work","658":"Installing VS Code & How Websites Work"},"number":{"887":"1","890":"1","9":"1","665":"1","658":"1"},"start":{"887":1470.08,"890":1476.08,"9":35.18,"665":1016.0,"658":1007.5},"end":{"887":1472.08,"890":1478.08,"9":37.64,"665":1017.0,"658":1008.5},"text":{"887":" while you are making money","890":" so you are earning along with learning","9":" Web development is a very profitable thing.","665":" Where it run.","658":" Where there is content."}}
+--------------------------------------------------------
+
+"where is making money"
+User asked this question related to the video chunks, you have to answer where and how much content 
+is taught inwhich video (in which video and at what timestamp) and guid the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course.

@@ -28,12 +28,26 @@ question_embedding = create_embedding([incoming_queary])[0]
 # print(np.vstack(df['embedding'].shape))
 similarities = cosine_similarity(np.vstack(df['embedding']), [question_embedding]).flatten()
 # print(similarities)
-top_results = 3
+top_results = 5
 max_index = similarities.argsort()[::-1][0:top_results] 
 # print(max_index)
 new_df = df.loc[max_index]
 # print(new_df[["title", "number", "text"]])
 
 
-for index, item in new_df.iterrows():
-    print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
+prompt = f'''I am teaching web development using Sigma web development course. Here are  video subtitle chunks conaining video title, video number, start time in seconds, end time in seconds, 
+text at that time :
+
+{new_df[["title", "number", "start", "end", "text"]].to_json()}
+--------------------------------------------------------
+
+"{incoming_queary}"
+User asked this question related to the video chunks, you have to answer where and how much content 
+is taught inwhich video (in which video and at what timestamp) and guid the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course.
+'''
+
+
+with open("prompt.txt", "w") as f:
+    f.write(prompt)
+# for index, item in new_df.iterrows():
+#     print(index, item["title"], item["number"], item["text"], item["start"], item["end"])
