@@ -1,8 +1,8 @@
 I am teaching web development in my Sigma web development course. Here are  video subtitle chunks conaining video title, video number, start time in seconds, end time in seconds, 
 text at that time :
 
-[{"title":"Installing VS Code & How Websites Work","number":"1","start":678.1,"end":680.1,"text":" How do websites work?"},{"title":"Installing VS Code & How Websites Work","number":"1","start":1830.08,"end":1833.08,"text":" how these websites work"},{"title":"Installing VS Code & How Websites Work","number":"1","start":1378.08,"end":1380.08,"text":" I am talking about website"},{"title":"Installing VS Code & How Websites Work","number":"1","start":919.9,"end":920.9,"text":" Which is the work of the browser."},{"title":"Installing VS Code & How Websites Work","number":"1","start":1628.08,"end":1630.08,"text":" a website is opened"}]
+[{"title":"Installing VS Code & How Websites Work","number":"1","start":1378.08,"end":1380.08,"text":" I am talking about website"},{"title":"Installing VS Code & How Websites Work","number":"1","start":812.1,"end":813.1,"text":" Server says."},{"title":"Installing VS Code & How Websites Work","number":"1","start":1438.08,"end":1440.08,"text":" we will talk about it"},{"title":"Installing VS Code & How Websites Work","number":"1","start":94.74,"end":95.94,"text":" So do comment."},{"title":"Installing VS Code & How Websites Work","number":"1","start":1436.08,"end":1438.08,"text":" and web development"}]
 --------------------------------------------------------
 
-"How do websites work tell me"
+"tell about SEO and core"
 User asked this question related to the video chunks, you have to answer in a human way (dont mention the a above formate, its just for you) where and how much content is taught inwhich video (in which video and at what timestamp) and guid the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course.
